@@ -263,6 +263,7 @@
 - [Auto GPT Plugins](https://github.com/Significant-Gravitas/Auto-GPT-Plugins)
 - [AutoGPT-Next-Web](https://github.com/Dogtiti/AutoGPT-Next-Web) An AgentGPT fork as a Web GUI
 - [AutoGPT Web](https://github.com/jina-ai/auto-gpt-web)
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) Unified OpenAI/Anthropic API gateway (306+ models), OAuth 2.1 remote MCP server (`https://veselo.ai/mcp`), and multi-language SDKs
 - [AutoGPT.js](https://github.com/zabirauf/AutoGPT.js)
 - [LoopGPT](https://github.com/farizrahman4u/loopgpt) a re-implementation of AutoGPT as a proper python package, modular and extensible
 - [Camel-AutoGPT](https://github.com/SamurAIGPT/Camel-AutoGPT) Communicaton between Agents like BabyAGI and AutoGPT
